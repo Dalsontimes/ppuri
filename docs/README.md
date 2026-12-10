@@ -1,6 +1,6 @@
 # 뿌리 공식 매뉴얼
 
-[프로젝트 첫 화면](../README.md) · [다운로드](https://github.com/Dalsontimes/ppuri/releases)
+[프로젝트 첫 화면](../README.md) · [앱 다운로드](https://github.com/Dalsontimes/ppuri/releases/tag/v0.1.0-preview.2)
 
 ## 처음 배우기
 

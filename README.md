@@ -7,7 +7,7 @@
 <p align="center">우리말로 생각하고, 우리말로 프로그램을 만드는 언어.</p>
 
 <p align="center">
-  <a href="https://github.com/Dalsontimes/ppuri/releases">다운로드</a> ·
+  <a href="https://github.com/Dalsontimes/ppuri/releases/tag/v0.1.0-preview.2">앱 다운로드</a> ·
   <a href="docs/learn/README.md">처음 배우기</a> ·
   <a href="docs/applications/README.md">실전 활용서</a> ·
   <a href="docs/README.md">매뉴얼</a> ·
