@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img">
+<rect width="600" height="420" rx="16" fill="#eef3ef"/>
+<rect x="28" y="25" width="544" height="370" rx="15" fill="#fff" stroke="#80958a"/>
+<rect x="28" y="25" width="544" height="48" rx="12" fill="#19312f"/>
+<text x="300" y="55" font-family="Apple SD Gothic Neo,sans-serif" font-size="18" text-anchor="middle" fill="#fff">메모 작성 화면</text>
+<rect x="65" y="90" width="470" height="34" rx="7" fill="#e4efe6" stroke="#a6b9ad"/><text x="300" y="113" font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle" fill="#19312f">메모를 작성하세요</text>
+<rect x="65" y="133" width="470" height="34" rx="7" fill="#e4efe6" stroke="#a6b9ad"/><text x="300" y="156" font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle" fill="#19312f">뿌리</text>
+<rect x="65" y="176" width="470" height="34" rx="7" fill="#e4efe6" stroke="#a6b9ad"/><text x="300" y="199" font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle" fill="#19312f">[ 글자 수 ]  [ 미리보기 ]</text>
+<rect x="65" y="219" width="470" height="34" rx="7" fill="#e4efe6" stroke="#a6b9ad"/><text x="300" y="242" font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle" fill="#19312f">글자 수: 2</text>
+<rect x="65" y="262" width="470" height="34" rx="7" fill="#e4efe6" stroke="#a6b9ad"/><text x="300" y="285" font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle" fill="#19312f">정리한 메모: 뿌리</text>
+<text x="300" y="380" font-family="Apple SD Gothic Neo,sans-serif" font-size="12" text-anchor="middle" fill="#53645b">화면 구성 예시 · 실제 화면과 다를 수 있습니다</text></svg>

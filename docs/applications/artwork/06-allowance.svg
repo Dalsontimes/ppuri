@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 128" role="img">
+<rect width="820" height="128" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo, sans-serif" font-size="15" text-anchor="middle">
+<rect x="12" y="32" width="184" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="70" fill="#19312f">용돈·지출</text>
+<path d="M196 64h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="32" width="184" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="70" fill="#19312f">반복 누적</text>
+<path d="M400 64h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="32" width="184" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="70" fill="#19312f">차액</text>
+<path d="M604 64h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="32" width="184" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="70" fill="#19312f">남은 돈</text>
+</g></svg>

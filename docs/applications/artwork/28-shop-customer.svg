@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" role="img">
+<rect width="820" height="265" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="18" text-anchor="middle">
+<path d="M264 114H290M282 108L290 114L282 120M530 114H556M548 108L556 114L548 120" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="24" y="85" width="240" height="58" rx="8" fill="#285d46" stroke="#57806c"/><text x="144.0" y="121" fill="#fff">고객 · 지갑</text>
+<rect x="290" y="85" width="240" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="410.0" y="121" fill="#19312f">지불 성공?</text>
+<rect x="556" y="85" width="240" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="676.0" y="121" fill="#19312f">상점 · 매출</text>
+<text x="410" y="236" font-size="17" fill="#19312f">성공한 지불만 매출에 반영합니다.</text></g></svg>

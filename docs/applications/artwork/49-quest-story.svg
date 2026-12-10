@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" role="img">
+<rect width="820" height="310" rx="12" fill="#f3f7f3"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#57806c"/></marker></defs>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="300" y="15" width="220" height="75" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="410.0" y="52.5" fill="#19312f" font-weight="bold">주민의 부탁</text>
+<text x="410.0" y="75.5" font-size="14" fill="#19312f">약초 두 개</text>
+<rect x="300" y="120" width="220" height="55" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="410.0" y="147.5" fill="#19312f" font-weight="bold">수량 검사</text>
+<text x="410.0" y="170.5" font-size="14" fill="#19312f">2개 이상인가?</text>
+<path d="M410 90L410 120" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="65" y="205" width="250" height="65" rx="9" fill="#285d46" stroke="#57806c"/><text x="190.0" y="237.5" fill="#fff" font-weight="bold">성공</text>
+<text x="190.0" y="260.5" font-size="14" fill="#fff">금화 10</text>
+<rect x="505" y="205" width="250" height="65" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="630.0" y="237.5" fill="#19312f" font-weight="bold">실패</text>
+<text x="630.0" y="260.5" font-size="14" fill="#19312f">약초 부족</text>
+<path d="M360 175L190 205" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M460 175L630 205" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="410" y="295" fill="#19312f" font-size="15">장면 이동과 임무 판정은 프로그램에서 명시적으로 연결합니다.</text></g></svg>

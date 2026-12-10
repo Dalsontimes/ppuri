@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" role="img">
+<rect width="820" height="290" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="75" y="88" width="150" height="62" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="150" y="125" fill="#19312f">열림</text>
+<rect x="335" y="88" width="150" height="62" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="410" y="125" fill="#19312f">닫힘</text>
+<rect x="595" y="88" width="150" height="62" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="670" y="125" fill="#19312f">잠김</text>
+<path d="M335 100H225m8 -6l-8 6 8 6M225 138H335m-8 -6l8 6 -8 6M485 100H595m-8 -6l8 6 -8 6M595 138H485m8 -6l-8 6 8 6" fill="none" stroke="#57806c" stroke-width="2"/><text x="280" y="85" fill="#19312f">열기</text><text x="280" y="165" fill="#19312f">닫기</text><text x="540" y="85" fill="#19312f">잠그기</text><text x="540" y="165" fill="#19312f">풀기</text><text x="410" y="203" fill="#19312f">처음상태: 닫힘</text>
+<text x="410" y="270" fill="#19312f" font-size="15">잠긴 상태에서는 풀기를 거쳐야 열 수 있습니다.</text></g></svg>

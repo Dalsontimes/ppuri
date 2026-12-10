@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" role="img">
+<rect width="820" height="290" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="45" y="100" width="730" height="26" rx="6" fill="#eadbd1"/><rect x="130" y="100" width="560" height="26" rx="6" fill="#57806c"/>
+<path d="M130 90V138" stroke="#19312f" stroke-width="2"/><text x="130" y="160" fill="#19312f">0</text>
+<path d="M690 90V138" stroke="#19312f" stroke-width="2"/><text x="690" y="160" fill="#19312f">100</text>
+<text x="410" y="70" fill="#285d46">허용 범위</text><text x="55" y="160" fill="#9e4036">−1</text><text x="765" y="160" fill="#9e4036">101</text>
+<text x="410" y="270" fill="#19312f" font-size="15">0과 100은 허용되며 구간 밖의 값은 거부됩니다.</text></g></svg>

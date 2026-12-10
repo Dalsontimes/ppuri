@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" role="img">
+<rect width="820" height="290" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle">
+<rect x="12" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="57" fill="#19312f">거리·시간</text>
+<path d="M196 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="57" fill="#19312f">입력 검사</text>
+<path d="M400 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="57" fill="#19312f">초속</text>
+<path d="M604 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="57" fill="#19312f">시속</text>
+<text x="410" y="150" font-size="26" fill="#19312f">1,200 m ÷ 120 s = 10 m/s</text><text x="410" y="216" font-size="24" fill="#285d46">10 × 3.6 = 36 km/h</text>
+</g></svg>

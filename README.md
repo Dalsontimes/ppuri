@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/Dalsontimes/ppuri/releases">다운로드</a> ·
   <a href="docs/learn/README.md">처음 배우기</a> ·
+  <a href="docs/applications/README.md">실전 활용서</a> ·
   <a href="docs/README.md">매뉴얼</a> ·
   <a href="examples/ppuri/beginner/">예제</a>
 </p>
@@ -45,6 +46,14 @@
 3. 위 예제를 입력하고 실행합니다.
 
 [설치 안내](docs/learn/00-start.md) · [뿌리 첫걸음](docs/learn/README.md)
+
+## 뿌리 실전 활용서
+
+<img src="docs/applications/cover.svg" width="130" alt="뿌리 실전 활용서 표지" align="right">
+
+10부 50장, 161쪽의 실습 중심 교과서입니다. 계산기, macOS 화면 앱, 자료 관리, 객체지향, 게임, 세계 문법을 차례로 배웁니다.
+
+[PDF](https://github.com/Dalsontimes/ppuri/releases/download/book-applications-1.0/PPURI-Applications.pdf) · [EPUB](https://github.com/Dalsontimes/ppuri/releases/download/book-applications-1.0/PPURI-Applications.epub) · [실습 꾸러미](https://github.com/Dalsontimes/ppuri/releases/download/book-applications-1.0/PPURI-Applications-Practice.zip) · [온라인 교과서](docs/applications/README.md)
 
 ## 배우기
 

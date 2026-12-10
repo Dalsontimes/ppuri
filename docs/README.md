@@ -14,6 +14,10 @@
 | [말뜻 사전](learn/glossary.md) | 쉬운 프로그래밍 용어 |
 | [문제 해결](learn/troubleshooting.md) | 흔한 오류와 해결법 |
 
+## 실전 활용서
+
+[뿌리 실전 활용서](applications/README.md) — 10부 50가지 작품, PDF·EPUB·실습 소스와 온라인 교과서.
+
 ## 더 깊이 배우기
 
 | 문서 | 내용 |

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" role="img">
+<rect width="820" height="290" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="300" y="18" width="220" height="54" rx="8" fill="#285d46"/><text x="410" y="51" fill="white">임무결과</text><path d="M410 72V105H150V128M410 105V128M410 105H670V128" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="45" y="128" width="210" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="150" y="166" fill="#19312f">성공(정수)</text>
+<rect x="305" y="128" width="210" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="410" y="166" fill="#19312f">실패(글)</text>
+<rect x="565" y="128" width="210" height="64" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="670" y="166" fill="#19312f">대기</text>
+<text x="410" y="270" fill="#19312f" font-size="15">한 번에 한 갈래만 선택되지만 모든 경우를 선언합니다.</text></g></svg>

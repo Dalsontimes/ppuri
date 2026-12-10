@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" role="img">
+<rect width="820" height="265" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="12" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="57" fill="#19312f">공격력·방어력</text>
+<path d="M196 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="57" fill="#19312f">피해 계산</text>
+<path d="M400 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="57" fill="#19312f">체력 차감</text>
+<path d="M604 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="57" fill="#19312f">종료 판정</text>
+<text x="155" y="122" fill="#19312f">시작</text><rect x="240" y="102" width="400" height="26" rx="5" fill="#dce4df"/><rect x="240" y="102" width="400.0" height="26" rx="5" fill="#57806c"/><text x="680" y="122" fill="#19312f">30</text>
+<text x="155" y="158" fill="#19312f">첫 공격 뒤</text><rect x="240" y="138" width="400" height="26" rx="5" fill="#dce4df"/><rect x="240" y="138" width="240.0" height="26" rx="5" fill="#57806c"/><text x="680" y="158" fill="#19312f">18</text>
+<text x="155" y="194" fill="#19312f">둘째 공격 뒤</text><rect x="240" y="174" width="400" height="26" rx="5" fill="#dce4df"/><rect x="240" y="174" width="0.0" height="26" rx="5" fill="#57806c"/><text x="680" y="194" fill="#19312f">0</text>
+<text x="410" y="239" fill="#19312f">피해와 남은 체력은 0 이상입니다.</text></g></svg>

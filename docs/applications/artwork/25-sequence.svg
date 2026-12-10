@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" role="img">
+<rect width="820" height="290" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle">
+<rect x="12" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="57" fill="#19312f">첫항·공차</text>
+<path d="M196 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="57" fill="#19312f">항 번호</text>
+<path d="M400 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="57" fill="#19312f">일반항</text>
+<path d="M604 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="57" fill="#19312f">누적합</text>
+<rect x="145" y="231" width="52" height="14" fill="#57806c"/><text x="171" y="223" fill="#19312f">2</text>
+<rect x="245" y="210" width="52" height="35" fill="#57806c"/><text x="271" y="202" fill="#19312f">5</text>
+<rect x="345" y="189" width="52" height="56" fill="#57806c"/><text x="371" y="181" fill="#19312f">8</text>
+<rect x="445" y="168" width="52" height="77" fill="#57806c"/><text x="471" y="160" fill="#19312f">11</text>
+<rect x="545" y="147" width="52" height="98" fill="#57806c"/><text x="571" y="139" fill="#19312f">14</text>
+<rect x="645" y="126" width="52" height="119" fill="#57806c"/><text x="671" y="118" fill="#19312f">17</text>
+<text x="410" y="270" fill="#19312f">공차 3 · 합계 57</text>
+</g></svg>

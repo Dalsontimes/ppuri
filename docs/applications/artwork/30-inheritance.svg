@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" role="img">
+<rect width="820" height="265" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="18" text-anchor="middle">
+<path d="M410 113V80M402 90L410 80L418 90M530 142H560" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="290" y="22" width="240" height="58" rx="8" fill="#285d46" stroke="#57806c"/><text x="410.0" y="58" fill="#fff">모험가 (부모)</text>
+<rect x="290" y="113" width="240" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="410.0" y="149" fill="#19312f">마법사 (자식)</text>
+<rect x="560" y="113" width="236" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="678.0" y="149" fill="#19312f">소개 동작 재정의</text>
+<text x="410" y="236" font-size="17" fill="#19312f">부모 자료형으로 받아도 실제 객체의 동작을 실행합니다.</text></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" role="img">
+<rect width="820" height="265" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="12" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="57" fill="#19312f">가방 목록</text>
+<path d="M196 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="57" fill="#19312f">물건 찾기</text>
+<path d="M400 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="57" fill="#19312f">한 개 제외</text>
+<path d="M604 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="57" fill="#19312f">새 목록</text>
+<rect x="145" y="114" width="145" height="64" rx="8" fill="#e9d6c9" stroke="#57806c"/><text x="217" y="151" fill="#19312f">물약</text>
+<rect x="325" y="114" width="145" height="64" rx="8" fill="#dcecdf" stroke="#57806c"/><text x="397" y="151" fill="#19312f">열쇠</text>
+<rect x="505" y="114" width="145" height="64" rx="8" fill="#dcecdf" stroke="#57806c"/><text x="577" y="151" fill="#19312f">물약</text>
+<path d="M155 122L280 170M155 170L280 122" stroke="#9e4036" stroke-width="3"/>
+<text x="410" y="239" fill="#19312f">같은 물건 두 개 중 하나만 소비합니다.</text></g></svg>

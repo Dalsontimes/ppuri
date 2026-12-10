@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" role="img">
+<rect width="820" height="310" rx="12" fill="#f3f7f3"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#57806c"/></marker></defs>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="35" y="40" width="235" height="100" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="152.5" y="90.0" fill="#19312f" font-weight="bold">모험가</text>
+<text x="152.5" y="113.0" font-size="14" fill="#19312f">금화 10 → 4 · 약초 0 → 2</text>
+<rect x="550" y="40" width="235" height="100" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="667.5" y="90.0" fill="#19312f" font-weight="bold">약초 상점</text>
+<text x="667.5" y="113.0" font-size="14" fill="#19312f">재고 5 → 3</text>
+<path d="M270 65L550 65" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M550 115L270 115" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="410" y="55" fill="#19312f">금화 6</text><text x="410" y="145" fill="#19312f">약초 2</text>
+<rect x="270" y="185" width="280" height="60" rx="9" fill="#285d46" stroke="#57806c"/><text x="410.0" y="215.0" fill="#fff" font-weight="bold">거래 검사</text>
+<text x="410.0" y="238.0" font-size="14" fill="#fff">금화 및 재고 확인</text>
+<text x="410" y="295" fill="#19312f" font-size="15">성공할 때만 금화 6, 약초 2, 재고 2가 이동합니다.</text></g></svg>

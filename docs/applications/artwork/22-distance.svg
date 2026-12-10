@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 290" role="img">
+<rect width="820" height="290" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="16" text-anchor="middle">
+<rect x="12" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="57" fill="#19312f">두 좌표</text>
+<path d="M196 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="57" fill="#19312f">가로·세로 차</text>
+<path d="M400 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="57" fill="#19312f">제곱합</text>
+<path d="M604 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="57" fill="#19312f">제곱근</text>
+<path d="M290 245H395V105Z" fill="#dcecdf" stroke="#285d46" stroke-width="3"/><text x="340" y="266" fill="#19312f">가로 차 3</text><text x="460" y="179" fill="#19312f">세로 차 4</text><text x="300" y="159" fill="#19312f">거리 5</text><circle cx="290" cy="245" r="5" fill="#b79045"/><circle cx="395" cy="105" r="5" fill="#b79045"/>
+</g></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 265" role="img">
+<rect width="820" height="265" rx="12" fill="#f3f7f3"/>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="12" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="104" y="57" fill="#19312f">명령 목록</text>
+<path d="M196 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="216" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="308" y="57" fill="#19312f">모험가 행동</text>
+<path d="M400 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="420" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="512" y="57" fill="#19312f">상태 변경</text>
+<path d="M604 51h18m-6 -5l6 5 -6 5" fill="none" stroke="#57806c" stroke-width="2"/>
+<rect x="624" y="22" width="184" height="58" rx="8" fill="#e0eee3" stroke="#57806c"/><text x="716" y="57" fill="#19312f">마지막 상태</text>
+<rect x="130" y="110" width="160" height="90" rx="8" fill="#285d46"/><text x="210" y="141" fill="white">체력</text><text x="210" y="176" font-size="26" fill="white">18/20</text>
+<rect x="330" y="110" width="160" height="90" rx="8" fill="#285d46"/><text x="410" y="141" fill="white">물약</text><text x="410" y="176" font-size="26" fill="white">0개</text>
+<rect x="530" y="110" width="160" height="90" rx="8" fill="#285d46"/><text x="610" y="141" fill="white">경험</text><text x="610" y="176" font-size="26" fill="white">20</text>
+<text x="410" y="239" fill="#19312f">작은 게임의 핵심은 명령과 상태의 연결입니다.</text></g></svg>

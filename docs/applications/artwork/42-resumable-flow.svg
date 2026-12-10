@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" role="img">
+<rect width="820" height="300" rx="12" fill="#f3f7f3"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#57806c"/></marker></defs>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="25" y="75" width="170" height="83" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="110.0" y="116.5" fill="#19312f" font-weight="bold">시작</text>
+<text x="110.0" y="139.5" font-size="14" fill="#19312f">10</text>
+<rect x="225" y="75" width="170" height="83" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="310.0" y="116.5" fill="#19312f" font-weight="bold">다듬기</text>
+<text x="310.0" y="139.5" font-size="14" fill="#19312f">12</text>
+<rect x="425" y="75" width="170" height="83" rx="9" fill="#285d46" stroke="#57806c"/><text x="510.0" y="116.5" fill="#fff" font-weight="bold">멈춤</text>
+<text x="510.0" y="139.5" font-size="14" fill="#fff">12 보존</text>
+<rect x="625" y="75" width="170" height="83" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="710.0" y="116.5" fill="#19312f" font-weight="bold">마무리</text>
+<text x="710.0" y="139.5" font-size="14" fill="#19312f">36</text>
+<path d="M195 117L225 117" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M395 117L425 117" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M595 117L625 117" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="610" y="61" fill="#19312f" font-size="14">재개</text>
+<text x="410" y="281" fill="#19312f" font-size="15">중단은 단계 사이에서만 일어나며 기억과 위치를 보존합니다.</text></g></svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" role="img">
+<rect width="820" height="310" rx="12" fill="#f3f7f3"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#57806c"/></marker></defs>
+<g font-family="Apple SD Gothic Neo,sans-serif" font-size="17" text-anchor="middle">
+<rect x="10" y="20" width="190" height="78" rx="9" fill="#285d46" stroke="#57806c"/><text x="105.0" y="59.0" fill="#fff" font-weight="bold">마을</text>
+<text x="105.0" y="82.0" font-size="14" fill="#fff">금화 10</text>
+<path d="M200 59L213 59" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="213" y="20" width="190" height="78" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="308.0" y="59.0" fill="#19312f" font-weight="bold">숲</text>
+<text x="308.0" y="82.0" font-size="14" fill="#19312f">약초 2 · +3틱</text>
+<path d="M403 59L416 59" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="416" y="20" width="190" height="78" rx="9" fill="#e0eee3" stroke="#57806c"/><text x="511.0" y="59.0" fill="#19312f" font-weight="bold">임무</text>
+<text x="511.0" y="82.0" font-size="14" fill="#19312f">보상 10</text>
+<path d="M606 59L619 59" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="619" y="20" width="190" height="78" rx="9" fill="#285d46" stroke="#57806c"/><text x="714.0" y="59.0" fill="#fff" font-weight="bold">대장간</text>
+<text x="714.0" y="82.0" font-size="14" fill="#fff">−8금화 · +4틱</text>
+<rect x="18" y="165" width="184" height="80" rx="9" fill="#285d46" stroke="#57806c"/><text x="110.0" y="205.0" fill="#fff" font-weight="bold">금화</text>
+<text x="110.0" y="228.0" font-size="14" fill="#fff">12</text>
+<rect x="218" y="165" width="184" height="80" rx="9" fill="#285d46" stroke="#57806c"/><text x="310.0" y="205.0" fill="#fff" font-weight="bold">약초</text>
+<text x="310.0" y="228.0" font-size="14" fill="#fff">0</text>
+<rect x="418" y="165" width="184" height="80" rx="9" fill="#285d46" stroke="#57806c"/><text x="510.0" y="205.0" fill="#fff" font-weight="bold">검 품질</text>
+<text x="510.0" y="228.0" font-size="14" fill="#fff">35</text>
+<rect x="618" y="165" width="184" height="80" rx="9" fill="#285d46" stroke="#57806c"/><text x="710.0" y="205.0" fill="#fff" font-weight="bold">논리 시간</text>
+<text x="710.0" y="228.0" font-size="14" fill="#fff">7틱</text>
+<path d="M715 98L715 165" stroke="#57806c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="410" y="295" fill="#19312f" font-size="15">모든 세계 상태는 명시적인 명령과 연결로 움직입니다.</text></g></svg>
