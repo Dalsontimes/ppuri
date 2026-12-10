@@ -1,0 +1,74 @@
+[
+  {
+    "file": "01-hello.ppuri",
+    "expected": "안녕하세요, 뿌리입니다!\n"
+  },
+  {
+    "file": "01-two-lines.ppuri",
+    "expected": "첫째 줄\n둘째 줄\n"
+  },
+  {
+    "file": "02-variables.ppuri",
+    "expected": "10\n20\n"
+  },
+  {
+    "file": "02-types.ppuri",
+    "expected": "12\n150.5\n하니\n참\n80\n"
+  },
+  {
+    "file": "03-shopping.ppuri",
+    "expected": "4500\n"
+  },
+  {
+    "file": "03-operators.ppuri",
+    "expected": "13\n7\n30\n2.5\n1\n"
+  },
+  {
+    "file": "04-score.ppuri",
+    "expected": "합격\n"
+  },
+  {
+    "file": "04-even.ppuri",
+    "expected": "홀수\n"
+  },
+  {
+    "file": "05-three-times.ppuri",
+    "expected": "뿌리\n뿌리\n뿌리\n"
+  },
+  {
+    "file": "05-sum.ppuri",
+    "expected": "55\n"
+  },
+  {
+    "file": "06-fruits.ppuri",
+    "expected": "사과\n배\n복숭아\n"
+  },
+  {
+    "file": "06-list-items.ppuri",
+    "expected": "10\n[30, 20, 10]\n"
+  },
+  {
+    "file": "07-double.ppuri",
+    "expected": "14\n"
+  },
+  {
+    "file": "07-korean-function.ppuri",
+    "expected": "15\n"
+  },
+  {
+    "file": "08-average.ppuri",
+    "expected": "90.0\n"
+  },
+  {
+    "file": "08-text.ppuri",
+    "expected": "2\n나무나무나무\n"
+  },
+  {
+    "file": "09-area.ppuri",
+    "expected": "200\n600\n150\n"
+  },
+  {
+    "file": "10-report.ppuri",
+    "expected": "85\n통과\n70\n연습\n95\n통과\n90\n통과\n평균\n85.0\n"
+  }
+]

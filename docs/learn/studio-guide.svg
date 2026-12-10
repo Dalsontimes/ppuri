@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="title desc">
+<title id="title">뿌리 개발터의 개념 구성도</title><desc id="desc">위쪽 검사 실행 버튼, 가운데 코드 편집 영역, 아래쪽 출력 영역을 보여주는 개념도.</desc>
+<rect width="760" height="420" rx="20" fill="#eef3ef"/><rect x="22" y="22" width="716" height="376" rx="16" fill="#fff" stroke="#a6b9ad"/>
+<rect x="22" y="22" width="716" height="60" rx="16" fill="#19312f"/><path d="M22 66H738V82H22Z" fill="#19312f"/>
+<g font-family="Apple SD Gothic Neo, Noto Sans CJK KR, sans-serif"><text x="44" y="58" font-size="20" font-weight="bold" fill="#fff">PPURI · 뿌리 개발터</text><rect x="520" y="35" width="84" height="34" rx="7" fill="#e6efe8"/><text x="562" y="57" font-size="15" text-anchor="middle" fill="#19312f">검사</text><rect x="614" y="35" width="96" height="34" rx="7" fill="#94d9b1"/><text x="662" y="57" font-size="15" text-anchor="middle" fill="#19312f">▶ 실행</text>
+<text x="42" y="112" font-size="15" font-weight="bold" fill="#35584a">① 바탕글 편집기</text><rect x="42" y="125" width="676" height="144" rx="8" fill="#f5f7f5"/>
+<text x="58" y="164" font-size="14" fill="#768c80">1</text><text x="92" y="164" font-size="19" fill="#19312f">변수 이름 = "뿌리"</text><text x="58" y="199" font-size="14" fill="#768c80">2</text><text x="92" y="199" font-size="19" fill="#19312f">이름 을 보여주기</text>
+<text x="42" y="299" font-size="15" font-weight="bold" fill="#35584a">② 실행 결과</text><rect x="42" y="312" width="676" height="65" rx="8" fill="#19312f"/><text x="60" y="340" font-size="18" fill="#a6e5ba">뿌리</text><text x="60" y="363" font-size="14" fill="#c3d9c9">실행 완료</text></g></svg>
