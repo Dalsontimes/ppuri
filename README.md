@@ -2,7 +2,7 @@
   <img src="branding/ppuri-mark.svg" width="120" alt="뿌리 로고">
 </p>
 
-<h1 align="center">뿌리 랭귀지 · PPURI Language</h1>
+<h1 align="center">뿌리 언어 · PPURI Language</h1>
 
 <p align="center">우리말로 생각하고, 우리말로 프로그램을 만드는 언어.</p>
 
